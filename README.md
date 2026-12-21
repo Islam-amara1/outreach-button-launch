@@ -1,5 +1,7 @@
 # Outreach — button-launch demo
 
+![Press the button — Outreach button-launch thumbnail](docs/thumbnail.jpg)
+
 A 25.7-second launch demo for an outbound data engine + operator CRM,
 rendered with the **button-launch** kit (one fixed orange-button animation,
 custom brand name + five text fields).
@@ -15,6 +17,12 @@ custom brand name + five text fields).
 - `outreach-launch.mp4` — kit render with its built-in effects-only SFX mix
 - `outreach-launch-music.mp4` — same video + an original music bed mixed
   underneath the kit SFX (sidechain-ducked, −14 LUFS)
+- `outreach-launch-music-v2.mp4` — **recommended**: scene-scored bed from the
+  v2-video HyperFrames project's numpy score engine, retimed to this timeline
+  (whooshes/impacts on cuts, ticks on counters, logo hit at 23.0s), −14.2 LUFS
+- `outreach-launch-music-v3.mp4` — FluidSynth/MIDI candidate (real piano,
+  strings, bass, guitar, drums) rendered on an Azure VM; unlistened draft,
+  pick whichever bed you prefer by ear
 
 Copy used (from `outreach-launch.json`):
 
@@ -57,6 +65,31 @@ the background with no timeout cap.
 python3 outreach-music-gen.py    # writes outreach-music-bed.wav
 python3 outreach-music-mix.py    # writes outreach-launch-music.mp4
 ```
+
+### Music v2 — scored with the v2-video engine
+
+`outreach-music-gen-v2.py` adapts `v2-video/scripts/audio/make_music.py`
+(96 BPM, five buses, sidechain pump, reverb sends) to 25.708s / 11 bars with
+a new SFX map on the button-launch shot cuts. `outreach-music-mix-v2.py`
+ducks it under the kit SFX and loudnorms to −14 LUFS.
+
+### Music v3 — MIDI + FluidSynth on Azure
+
+`outreach-midi-gen-v3.py` writes a humanized MIDI arrangement (same harmony
+as v2); render it with FluidSynth + FluidR3_GM soundfont:
+
+```bash
+fluidsynth -ni -F music-v3.wav -r 48000 -g 0.9 \
+  -o synth.reverb.active=1 -o synth.chorus.active=1 \
+  /usr/share/sounds/sf2/FluidR3_GM.sf2 outreach-music-v3.mid
+python3 outreach-music-mix-v3.py   # duck + loudnorm under kit SFX
+```
+
+Rendered on an Azure for Students VM (Standard_B2s_v2, denmarkeast — one of
+the five regions student subs allow; VM deleted after the render).
+
+Thumbnail (`docs/thumbnail.jpg`): HTML still shot in Chrome with the
+v2-video project's Bungee font + a frame from this video.
 
 ## Credits
 
