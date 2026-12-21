@@ -1,0 +1,29 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:'Bungee';src:url('../fonts/bungee-latin.woff2') format('woff2');font-display:swap}
+@font-face{font-family:'GeistMono';src:url('../fonts/geist-mono-latin-var.woff2') format('woff2');font-display:swap}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1920px;height:1080px;background:#070714;overflow:hidden;font-family:'GeistMono',monospace}
+.scan{position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(255,255,255,.035) 0 1px,transparent 1px 5px)}
+.label{position:absolute;left:96px;top:84px;color:#AEB6E8;font-size:30px;letter-spacing:.34em}
+.label b{color:#FFE93D;font-weight:400}
+h1{position:absolute;left:96px;top:230px;font-family:'Bungee',sans-serif;font-size:120px;line-height:1.04;color:#fff;text-transform:uppercase;text-shadow:8px 8px 0 #FF2E88}
+h1 .g{color:#2CFF7C;text-shadow:8px 8px 0 #37E6FF}
+.sub{position:absolute;left:96px;top:560px;color:#C9D2FF;font-size:34px;letter-spacing:.06em;max-width:760px;line-height:1.5}
+.sub b{color:#FFE93D;font-weight:400}
+.card{position:absolute;right:110px;top:190px;width:760px;height:600px;border:3px solid #2CFF7C;box-shadow:14px 14px 0 #FF2E88;transform:rotate(2deg);overflow:hidden;background:#111}
+.card img{width:100%;height:100%;object-fit:cover;display:block}
+.cursor{position:absolute;right:660px;top:640px;width:74px;height:74px;background:#2CFF7C;clip-path:polygon(0 0,100% 52%,58% 58%,74% 100%,54% 100%,40% 64%,0 88%);filter:drop-shadow(4px 4px 0 #FF2E88);transform:rotate(-8deg)}
+.foot{position:absolute;left:96px;bottom:72px;color:#AEB6E8;font-size:28px;letter-spacing:.3em}
+.foot b{color:#37E6FF;font-weight:400}
+</style></head>
+<body>
+<div class="scan"></div>
+<div class="label">{{LABEL}}</div>
+<h1>{{LINE1}}<br>{{LINE2_WHITE}} <span class="g">{{LINE2_GREEN}}</span></h1>
+<div class="sub">{{SUB}}</div>
+<div class="card"><img src="{{HERO_IMG}}"></div>
+<div class="cursor"></div>
+<div class="foot">{{FOOT}}</div>
+</body></html>

@@ -1,0 +1,219 @@
+[
+  {
+    "name": "whoosh-long",
+    "file": "sfx/whoosh-long.wav",
+    "description": "scene-change whoosh, 0.75s",
+    "duration_s": 0.75,
+    "license": "original synth (v2-video engine) \u2014 yours, no restrictions"
+  },
+  {
+    "name": "whoosh-bright",
+    "file": "sfx/whoosh-bright.wav",
+    "description": "brighter whoosh for upward moves",
+    "duration_s": 0.75,
+    "license": "original synth (v2-video engine) \u2014 yours, no restrictions"
+  },
+  {
+    "name": "whoosh-short",
+    "file": "sfx/whoosh-short.wav",
+    "description": "quick swipe, 0.4s",
+    "duration_s": 0.4,
+    "license": "original synth (v2-video engine) \u2014 yours, no restrictions"
+  },
+  {
+    "name": "riser",
+    "file": "sfx/riser.wav",
+    "description": "riser into a cut/hit, 0.55s",
+    "duration_s": 0.55,
+    "license": "original synth (v2-video engine) \u2014 yours, no restrictions"
+  },
+  {
+    "name": "riser-long",
+    "file": "sfx/riser-long.wav",
+    "description": "long build riser, 1.2s",
+    "duration_s": 1.2,
+    "license": "original synth (v2-video engine) \u2014 yours, no restrictions"
+  },
+  {
+    "name": "impact-small",
+    "file": "sfx/impact-small.wav",
+    "description": "sub thump + air, ordinary landing",
+    "duration_s": 0.75,
+    "license": "original synth (v2-video engine) \u2014 yours, no restrictions"
+  },
+  {
+    "name": "impact-big",
+    "file": "sfx/impact-big.wav",
+    "description": "big sub drop for hero moments",
+    "duration_s": 1.2,
+    "license": "original synth (v2-video engine) \u2014 yours, no restrictions"
+  },
+  {
+    "name": "kick",
+    "file": "sfx/kick.wav",
+    "description": "pitch-swept kick drum one-shot",
+    "duration_s": 0.46,
+    "license": "original synth (v2-video engine) \u2014 yours, no restrictions"
+  },
+  {
+    "name": "snare",
+    "file": "sfx/snare.wav",
+    "description": "noise+body snare",
+    "duration_s": 0.26,
+    "license": "original synth (v2-video engine) \u2014 yours, no restrictions"
+  },
+  {
+    "name": "clap",
+    "file": "sfx/clap.wav",
+    "description": "layered clap burst",
+    "duration_s": 0.3,
+    "license": "original synth (v2-video engine) \u2014 yours, no restrictions"
+  },
+  {
+    "name": "hat-closed",
+    "file": "sfx/hat-closed.wav",
+    "description": "closed hi-hat tick",
+    "duration_s": 0.06,
+    "license": "original synth (v2-video engine) \u2014 yours, no restrictions"
+  },
+  {
+    "name": "hat-open",
+    "file": "sfx/hat-open.wav",
+    "description": "open hi-hat wash",
+    "duration_s": 0.24,
+    "license": "original synth (v2-video engine) \u2014 yours, no restrictions"
+  },
+  {
+    "name": "shaker-accent",
+    "file": "sfx/shaker-accent.wav",
+    "description": "accented shaker hit",
+    "duration_s": 0.07,
+    "license": "original synth (v2-video engine) \u2014 yours, no restrictions"
+  },
+  {
+    "name": "shaker-soft",
+    "file": "sfx/shaker-soft.wav",
+    "description": "soft shaker tick",
+    "duration_s": 0.05,
+    "license": "original synth (v2-video engine) \u2014 yours, no restrictions"
+  },
+  {
+    "name": "rim-click",
+    "file": "sfx/rim-click.wav",
+    "description": "rimshot syncopation click",
+    "duration_s": 0.09,
+    "license": "original synth (v2-video engine) \u2014 yours, no restrictions"
+  },
+  {
+    "name": "tom-high",
+    "file": "sfx/tom-high.wav",
+    "description": "tom fill piece, high",
+    "duration_s": 0.34,
+    "license": "original synth (v2-video engine) \u2014 yours, no restrictions"
+  },
+  {
+    "name": "tom-low",
+    "file": "sfx/tom-low.wav",
+    "description": "tom fill piece, low",
+    "duration_s": 0.34,
+    "license": "original synth (v2-video engine) \u2014 yours, no restrictions"
+  },
+  {
+    "name": "pop-soft",
+    "file": "sfx/pop-soft.wav",
+    "description": "soft pop (720Hz family), card landings",
+    "duration_s": 0.05,
+    "license": "original synth (v2-video engine) \u2014 yours, no restrictions"
+  },
+  {
+    "name": "click-ui",
+    "file": "sfx/click-ui.wav",
+    "description": "UI click, buttons/taps",
+    "duration_s": 0.05,
+    "license": "original synth (v2-video engine) \u2014 yours, no restrictions"
+  },
+  {
+    "name": "click-sharp",
+    "file": "sfx/click-sharp.wav",
+    "description": "sharp click, cursor press",
+    "duration_s": 0.05,
+    "license": "original synth (v2-video engine) \u2014 yours, no restrictions"
+  },
+  {
+    "name": "tick-count",
+    "file": "sfx/tick-count.wav",
+    "description": "count-up tick",
+    "duration_s": 0.05,
+    "license": "original synth (v2-video engine) \u2014 yours, no restrictions"
+  },
+  {
+    "name": "bell-c6",
+    "file": "sfx/bell-c6.wav",
+    "description": "bell sparkle C6",
+    "duration_s": 0.9,
+    "license": "original synth (v2-video engine) \u2014 yours, no restrictions"
+  },
+  {
+    "name": "bell-e6",
+    "file": "sfx/bell-e6.wav",
+    "description": "bell sparkle E6",
+    "duration_s": 0.9,
+    "license": "original synth (v2-video engine) \u2014 yours, no restrictions"
+  },
+  {
+    "name": "bell-g6",
+    "file": "sfx/bell-g6.wav",
+    "description": "bell sparkle G6",
+    "duration_s": 0.9,
+    "license": "original synth (v2-video engine) \u2014 yours, no restrictions"
+  },
+  {
+    "name": "bell-c7",
+    "file": "sfx/bell-c7.wav",
+    "description": "bell sparkle C7, success arp top",
+    "duration_s": 0.95,
+    "license": "original synth (v2-video engine) \u2014 yours, no restrictions"
+  },
+  {
+    "name": "coin-988",
+    "file": "sfx/coin-988.wav",
+    "description": "arcade coin blip B5",
+    "duration_s": 0.09,
+    "license": "original synth (v2-video engine) \u2014 yours, no restrictions"
+  },
+  {
+    "name": "coin-1319",
+    "file": "sfx/coin-1319.wav",
+    "description": "arcade coin blip E6 (pair with coin-988)",
+    "duration_s": 0.24,
+    "license": "original synth (v2-video engine) \u2014 yours, no restrictions"
+  },
+  {
+    "name": "blip-660",
+    "file": "sfx/blip-660.wav",
+    "description": "soft square blip E5",
+    "duration_s": 0.09,
+    "license": "original synth (v2-video engine) \u2014 yours, no restrictions"
+  },
+  {
+    "name": "sweep-up",
+    "file": "sfx/sweep-up.wav",
+    "description": "power-up sweep up",
+    "duration_s": 0.38,
+    "license": "original synth (v2-video engine) \u2014 yours, no restrictions"
+  },
+  {
+    "name": "sweep-down",
+    "file": "sfx/sweep-down.wav",
+    "description": "power-down sweep down",
+    "duration_s": 0.38,
+    "license": "original synth (v2-video engine) \u2014 yours, no restrictions"
+  },
+  {
+    "name": "pluck-c6",
+    "file": "sfx/pluck-c6.wav",
+    "description": "bright pluck C6 for arps/melody",
+    "duration_s": 0.42,
+    "license": "original synth (v2-video engine) \u2014 yours, no restrictions"
+  }
+]

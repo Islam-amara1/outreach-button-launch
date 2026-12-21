@@ -1,0 +1,19 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:'Bungee';src:url('../fonts/bungee-latin.woff2') format('woff2');font-display:swap}
+@font-face{font-family:'GeistMono';src:url('../fonts/geist-mono-latin-var.woff2') format('woff2');font-display:swap}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1920px;height:1080px;background:#070714;overflow:hidden;font-family:'GeistMono',monospace;text-align:center}
+.scan{position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(255,255,255,.035) 0 1px,transparent 1px 5px)}
+.kicker{margin-top:330px;color:#FFE93D;font-size:36px;letter-spacing:.4em}
+h1{margin-top:44px;font-family:'Bungee',sans-serif;font-size:150px;line-height:1.05;color:#fff;text-transform:uppercase;text-shadow:9px 9px 0 #FF2E88}
+h1 .g{color:#2CFF7C;text-shadow:9px 9px 0 #37E6FF}
+.sub{margin-top:52px;color:#C9D2FF;font-size:34px;letter-spacing:.06em}
+</style></head>
+<body>
+<div class="scan"></div>
+<div class="kicker">{{KICKER}}</div>
+<h1>{{LINE1}}<br><span class="g">{{LINE2_GREEN}}</span></h1>
+<div class="sub">{{SUB}}</div>
+</body></html>

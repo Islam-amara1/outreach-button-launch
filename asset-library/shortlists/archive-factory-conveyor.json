@@ -1,0 +1,83 @@
+{
+  "source": "archive",
+  "query": "factory conveyor",
+  "type": "video",
+  "retrieved_at": "2026-12-21",
+  "candidates": [
+    {
+      "source": "archive.org",
+      "id": "0240_When_the_Circuit_Breaks_Americas_Energy_Crisis_11_24_08_00",
+      "title": "When the Circuit Breaks: America's Energy Crisis",
+      "page_url": "https://archive.org/details/0240_When_the_Circuit_Breaks_Americas_Energy_Crisis_11_24_08_00",
+      "creator": "Concept Films, Inc.",
+      "width": null,
+      "height": null,
+      "duration_s": null,
+      "preview_url": "https://archive.org/services/img/0240_When_the_Circuit_Breaks_Americas_Energy_Crisis_11_24_08_00",
+      "file_url": "https://archive.org/download/0240_When_the_Circuit_Breaks_Americas_Energy_Crisis_11_24_08_00/",
+      "license": "UNSPECIFIED \u2014 verify on item page (only use items with Public Domain/CC0 dedication)",
+      "attribution_required": false,
+      "downloads": 14990
+    },
+    {
+      "source": "archive.org",
+      "id": "0906_Industrial_footage_unedited_Bordens_dairy_03_22_42_06",
+      "title": "[Industrial footage, unedited: Borden's dairy]",
+      "page_url": "https://archive.org/details/0906_Industrial_footage_unedited_Bordens_dairy_03_22_42_06",
+      "creator": "Borden's",
+      "width": null,
+      "height": null,
+      "duration_s": null,
+      "preview_url": "https://archive.org/services/img/0906_Industrial_footage_unedited_Bordens_dairy_03_22_42_06",
+      "file_url": "https://archive.org/download/0906_Industrial_footage_unedited_Bordens_dairy_03_22_42_06/",
+      "license": "UNSPECIFIED \u2014 verify on item page (only use items with Public Domain/CC0 dedication)",
+      "attribution_required": false,
+      "downloads": 4863
+    },
+    {
+      "source": "archive.org",
+      "id": "0039_Animals_in_Modern_Life_E00017_15_10_44_00",
+      "title": "Animals in Modern Life",
+      "page_url": "https://archive.org/details/0039_Animals_in_Modern_Life_E00017_15_10_44_00",
+      "creator": "ERPI Classroom Films, Inc.",
+      "width": null,
+      "height": null,
+      "duration_s": null,
+      "preview_url": "https://archive.org/services/img/0039_Animals_in_Modern_Life_E00017_15_10_44_00",
+      "file_url": "https://archive.org/download/0039_Animals_in_Modern_Life_E00017_15_10_44_00/",
+      "license": "UNSPECIFIED \u2014 verify on item page (only use items with Public Domain/CC0 dedication)",
+      "attribution_required": false,
+      "downloads": 5121
+    },
+    {
+      "source": "archive.org",
+      "id": "0655_Getting_Acquainted_with_Engineering",
+      "title": "Getting Acquainted with Engineering",
+      "page_url": "https://archive.org/details/0655_Getting_Acquainted_with_Engineering",
+      "creator": "Iowa State College, Film Production Unit",
+      "width": null,
+      "height": null,
+      "duration_s": null,
+      "preview_url": "https://archive.org/services/img/0655_Getting_Acquainted_with_Engineering",
+      "file_url": "https://archive.org/download/0655_Getting_Acquainted_with_Engineering/",
+      "license": "UNSPECIFIED \u2014 verify on item page (only use items with Public Domain/CC0 dedication)",
+      "attribution_required": false,
+      "downloads": 4948
+    },
+    {
+      "source": "archive.org",
+      "id": "0568_To_Each_Other_19_49_23_00",
+      "title": "To Each Other",
+      "page_url": "https://archive.org/details/0568_To_Each_Other_19_49_23_00",
+      "creator": "Handy (Jam) Organization",
+      "width": null,
+      "height": null,
+      "duration_s": null,
+      "preview_url": "https://archive.org/services/img/0568_To_Each_Other_19_49_23_00",
+      "file_url": "https://archive.org/download/0568_To_Each_Other_19_49_23_00/",
+      "license": "UNSPECIFIED \u2014 verify on item page (only use items with Public Domain/CC0 dedication)",
+      "attribution_required": false,
+      "downloads": 2316
+    }
+  ]
+}

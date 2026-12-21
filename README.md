@@ -91,6 +91,14 @@ the five regions student subs allow; VM deleted after the render).
 Thumbnail (`docs/thumbnail.jpg`): HTML still shot in Chrome with the
 v2-video project's Bungee font + a frame from this video.
 
+## Watch / reuse
+
+- v2.video project (all four music versions, watch/compare):
+  https://v2.video/ismwaver999/outreach-press-the-button
+- `asset-library/` — reusable SFX stem pack (synthesized with the v2-video
+  engine), thumbnail/end-card/title templates, stock shortlist collector
+  with license ledger, and the artifact-collector agent definition.
+
 ## Credits
 
 - button-launch kit graphics/render by Proxima (see kit's `CREDITS.md`);

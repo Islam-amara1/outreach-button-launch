@@ -1,0 +1,22 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:'Bungee';src:url('../fonts/bungee-latin.woff2') format('woff2');font-display:swap}
+@font-face{font-family:'GeistMono';src:url('../fonts/geist-mono-latin-var.woff2') format('woff2');font-display:swap}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1920px;height:1080px;background:#070714;overflow:hidden;font-family:'GeistMono',monospace;text-align:center}
+.scan{position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(255,255,255,.035) 0 1px,transparent 1px 5px)}
+.mark{margin-top:250px;font-family:'Bungee',sans-serif;font-size:190px;color:#2CFF7C;text-transform:uppercase;text-shadow:10px 10px 0 #FF2E88}
+.cta{margin-top:56px;font-size:44px;letter-spacing:.3em;color:#FFE93D}
+.cta b{color:#37E6FF;font-weight:400}
+.score{position:absolute;right:96px;top:84px;color:#AEB6E8;font-size:28px;letter-spacing:.3em;text-align:right}
+.score span{display:block;font-family:'Bungee',sans-serif;font-size:64px;color:#FFE93D;text-shadow:5px 5px 0 #FF2E88;letter-spacing:.04em;margin-top:10px}
+.foot{position:absolute;left:0;right:0;bottom:72px;color:#AEB6E8;font-size:26px;letter-spacing:.3em}
+</style></head>
+<body>
+<div class="scan"></div>
+<div class="score">SCORE<span>{{SCORE}}</span></div>
+<div class="mark">{{BRAND}}</div>
+<div class="cta">{{CTA}}</div>
+<div class="foot">{{FOOT}}</div>
+</body></html>
